@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Eli's Beary First Birthday RSVP</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="cloud cloud1"></div>
+<div class="cloud cloud2"></div>
+<div class="cloud cloud3"></div>
+<div class="cloud cloud4"></div>
+<div class="cloud cloud5"></div>
+<div class="cloud cloud6"></div>
+<div class="cloud cloud7"></div>
+<div class="cloud cloud8"></div>
+<div class="cloud cloud9"></div>
+<div class="cloud cloud10"></div>
+
+<div class="sparkles"></div>
+
+<div class="container">
+  <h1>Eli's Beary<br>First Birthday 🐻</h1>
+  <h2>RSVP</h2>
+  <p class="subtitle">The favour of your reply is requested</p>
+  
+  
+  
+  <div class="message-box">
+  <p class="small-text">Every seat is reserved with love and intention.</p>
+  <p class="small-text">Kindly confirm your attendance below.</p>
+</div>
+
+  <label>GUEST NAME</label>
+  <input 
+   id="guestName" 
+   type="text" 
+   enterkeyhint="search"
+   placeholder="Enter your full name as written on the invitation">
+  <button onclick="searchGuest()">Search</button>
+ 
+
+  <div id="result"></div>
+
+  <div id="rsvpSection" style="display:none;">
+    <label>ATTENDANCE</label>
+    <select id="attendance">
+      <option value="">Select your response</option>
+      <option value="accept">Joyfully Accepts</option>
+      <option value="decline">Regretfully Declines</option>
+    </select>
+
+    <div id="seatFields"></div>
+
+<button id="confirmBtn" onclick="confirmAttendance()">
+  Confirm Attendance
+</button>
+
+    <div class="disclaimer">
+      <p>
+        Only guests with confirmed RSVPs will be accommodated at the celebration.
+        We respectfully ask that you refer to the number of reserved seats indicated in your invitation.
+      </p>
+
+      <p> While we would love to celebrate with everyone, our guest list is strictly limited to invited guests only.  <strong> We request no additional plus-ones or unlisted companions. </strong> </p>
+    </div>
+  </div>
+
+<div id="overlay" class="overlay" style="display:none;"></div>
+<div id="thankYouMessage" class="thank-you-modal" style="display:none;"></div>
+  
+  
+  
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
