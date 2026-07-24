@@ -137,7 +137,8 @@ const groups = [
   {
     members: [
       "Karess Quiñones",
-      "Gideon Athena Khael Q. Egagamao"
+      "Gideon Athena Khael Q. Egagamao",
+      "Ralf Laurence R. Osis"
     ]
   },
   
