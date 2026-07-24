@@ -349,6 +349,80 @@ const groups = [
       "Bren Juris Causapin"
     ]
   },
+
+   {
+    members: [
+      "John Henry Quiatzon"
+    ]
+  },
+
+{
+    members: [
+      "Christian Sabong"
+    ]
+  },
+
+{
+    members: [
+      "Jesstine Reyes"
+    ]
+  },
+
+{
+    members: [
+      "Mylene Bardinas"
+    ]
+  },
+
+{
+    members: [
+      "Lovely Rodriguez "
+    ]
+  },
+
+{
+    members: [
+      "Camille Dulce"
+    ]
+  },
+
+{
+    members: [
+      "Chris Guinoo"
+    ]
+  },
+
+
+{
+    members: [
+      "Ana Diño"
+    ]
+  },
+
+{
+    members: [
+      "Jericho Cadion"
+    ]
+  },
+
+{
+    members: [
+      "Manuel Nabio"
+    ]
+  },
+
+{
+    members: [
+      "Julie Clamosa"
+    ]
+  },
+
+{
+    members: [
+      "Renz Viana"
+    ]
+  },
+   
   
 ];
 
