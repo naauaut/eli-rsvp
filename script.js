@@ -139,7 +139,7 @@ const groups = [
       "Karess Quiñones",
       "Gideon Athena Khael Q. Egagamao",
       "Ralf Laurence R. Osis"
-    ]
+    ] 
   },
   
   {
