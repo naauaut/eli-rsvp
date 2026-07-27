@@ -9,13 +9,6 @@ const groups = [
     ]
   },
   
-  {
-    members: [
-      "Jane Jane Doe"
-    ]
-  },
-  
-  
    {
     members: [
       "Jared Negosa",
@@ -234,16 +227,12 @@ const groups = [
       "Allan S. Sanchez",
       "Annaliza Sanchez",
       "Annamae Sanchez",
-      "Allen Sanchez"
+      "Cha Aledo",
+      "Allen Sanchez",
+      "Rica Trinidad"
     ]
   },
   
-  {
-    members: [
-      "Allysa Sanchez-Hadjulani",
-      "Kharlsen Hadjulani"
-    ]
-  },
   
   {
     members: [
