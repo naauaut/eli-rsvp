@@ -328,7 +328,7 @@ const groups = [
   {
     members: [
       "Mikka Ella R. Sanchez",
-      "Liza Realda"
+      "Vhenz Andrew R. Sanchez"
     ]
   },
   
